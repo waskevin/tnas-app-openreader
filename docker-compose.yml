@@ -1,0 +1,9 @@
+services:
+  openreader:
+    image: 
+richardr1126/openreader-webui
+:
+0.2.2-patch.2
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
