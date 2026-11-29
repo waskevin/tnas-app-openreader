@@ -4,3 +4,11 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      BASE_URL: ${BASE_URL:-http://localhost:10053}
+      AUTH_SECRET: ${AUTH_SECRET:-change-this-auth-secret}
+      USE_ANONYMOUS_AUTH_SESSIONS: ${USE_ANONYMOUS_AUTH_SESSIONS:-true}
+    ports:
+      - "10053:3003"
+      - "18333:8333"
+    volumes:
+      - ./docstore:/app/docstore
